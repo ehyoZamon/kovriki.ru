@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<!-- Creator: CorelDRAW 2018 (64-Bit) -->
+<svg xmlns="http://www.w3.org/2000/svg" xml:space="preserve" width="46.482mm" height="40.2166mm"= version="1.1" style="shape-rendering:geometricPrecision; text-rendering:geometricPrecision; image-rendering:optimizeQuality; fill-rule:evenodd; clip-rule:evenodd"
+viewBox="0 0 4648.2 4021.66"
+ xmlns:xlink="http://www.w3.org/1999/xlink">
+ <defs>
+  <style type="text/css">
+   <![CDATA[
+    .fil0 {fill:#2B2A29;fill-opacity:0.000000}
+   ]]>
+  </style>
+   <clipPath id="id0">
+    <rect x="-0.83" y="78.13" width="4543.2" height="3930.83"/>
+   </clipPath>
+ </defs>
+ <g id="Слой_x0020_1">
+  <metadata id="CorelCorpID_0Corel-Layer"/>
+  <g style="clip-path:url(#id0)">
+   <image id="phone_table.png" x="-0.83" y="78.13" width="4543.2" height="3930.83" xlink:href="http://sklad.ehyo.tj/images/phone_table.png"/>
+  </g>
+  <a xlink:href="tel: kovriki2005@mail.ru">
+   <polygon class="fil0" points="2100.5,523.2 220.9,523.2 220.9,1141.26 2100.5,1141.26 "/>
+  </a>
+  <a xlink:href="https://t.me/dom50km">
+   <polygon class="fil0" points="3975.1,1485.9 2625.81,1485.9 2625.81,1734.1 3975.1,1734.1 "/>
+  </a>
+  <a xlink:href="https://wa.me/79660956060">
+   <polygon class="fil0" points="4322.23,1762.83 2615.08,1762.83 2615.08,2011.03 4322.23,2011.03 "/>
+  </a>
+ </g>
+</svg>

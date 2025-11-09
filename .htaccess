@@ -1,0 +1,16 @@
+AddDefaultCharset UTF-8
+<IfModule mod_mime.c>
+    AddType text/html;charset=UTF-8 .html
+    AddType text/css;charset=UTF-8 .css
+    AddType application/javascript;charset=UTF-8 .js
+</IfModule>
+
+# Перенаправление с www на non-www
+RewriteEngine On
+RewriteCond %{HTTP_HOST} ^www\.example\.com [NC]
+RewriteRule ^(.*)$ https://kovriki.ru/$1 [L,R=301]
+
+# ИЛИ наоборот: с non-www на www
+RewriteEngine On
+RewriteCond %{HTTP_HOST} ^kovriki\.ru [NC]
+RewriteRule ^(.*)$ https://www.kovriki.ru/$1 [L,R=301]
